@@ -18,11 +18,11 @@
       ]
     },
     {
-      "username": "client_key_1",
-      "password": "client_pass",
+      "username": "BGBxTECH",
+      "password": "BGBxTECH",
       "build_id": "1da39b564b34e030", 
       "expire_date": "2025-12-09",
-      "authorized_device_ids": ["c4f3d2b1a0e9f8g7"] 
+      "authorized_device_ids": ["1da39b564b34e030"] 
     }
   ]
 }
