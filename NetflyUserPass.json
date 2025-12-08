@@ -1,24 +1,16 @@
-{
-  "maintenance": {
-    "enabled": true,
-    "background_color": "#FF0000",
-    "message": "The application is currently undergoing scheduled maintenance. We'll be back online soon."
-  },
-  "credentials": [
-    {
-      [
-  {
-    "id": "6d95fal7c7e40bea",
-    "username": "dpmods",
-    "password": "dpmods",
-    "expiresAt": "2025-12-31",
-    "allowOffline": false
-  },
+[
   {
     "id": "1da39b564b34e030",
-    "username": "user2",
-    "password": "pass2",
+    "username": "BGBxTECH",
+    "password": "BGBxTECH",
     "expiresAt": "2025-12-09",
     "allowOffline": true
+  },
+  {
+    "id": "android_device_id_2",
+    "username": "user2",
+    "password": "pass2",
+    "expiresAt": "2025-11-30",
+    "allowOffline": false
   }
 ]
