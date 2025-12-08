@@ -6,23 +6,19 @@
   },
   "credentials": [
     {
-      "username": "admin",
-      "password": "admin",
-      "build_id": "1.0",  
-      "expire_date": "2026-03-01",
-      "authorized_device_ids": [     
-        "88e99b0c741499cc",         
-        "4b85f2a10d9e8c44",   
-        "3ba4a93f018dc799",   
-        "UNKNOWN"                    
-      ]
-    },
-    {
-      "username": "BGBxTECH",
-      "password": "BGBxTECH",
-      "build_id": "1da39b564b34e030", 
-      "expire_date": "2025-12-09",
-      "authorized_device_ids": ["1da39b564b34e030"] 
-    }
-  ]
-}
+      [
+  {
+    "id": "6d95fal7c7e40bea",
+    "username": "dpmods",
+    "password": "dpmods",
+    "expiresAt": "2025-12-31",
+    "allowOffline": false
+  },
+  {
+    "id": "1da39b564b34e030",
+    "username": "user2",
+    "password": "pass2",
+    "expiresAt": "2025-12-09",
+    "allowOffline": false
+  }
+]
