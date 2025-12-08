@@ -19,6 +19,6 @@
     "username": "user2",
     "password": "pass2",
     "expiresAt": "2025-12-09",
-    "allowOffline": false
+    "allowOffline": true
   }
 ]
